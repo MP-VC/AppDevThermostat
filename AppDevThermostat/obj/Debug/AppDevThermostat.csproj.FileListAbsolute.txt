@@ -1,0 +1,9 @@
+C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\bin\Debug\AppDevThermostat.exe.config
+C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\bin\Debug\AppDevThermostat.exe
+C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\bin\Debug\AppDevThermostat.pdb
+C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.csproj.AssemblyReference.cache
+C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.Properties.Resources.resources
+C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.csproj.GenerateResource.cache
+C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.csproj.CoreCompileInputs.cache
+C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.exe
+C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.pdb
