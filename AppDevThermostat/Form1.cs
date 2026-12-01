@@ -10,11 +10,11 @@ using System.Windows.Forms;
 
 namespace AppDevThermostat
 {
-    public partial class Form1 : Form
+    public partial class addButton_Click : Form
     {
         private string connectionString = "Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=HeliosDB;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=False;Application Intent=ReadWrite;Multi Subnet Failover=False;Command Timeout=30";
         
-        public Form1()
+        public addButton_Click()
         {
             InitializeComponent();
         }
