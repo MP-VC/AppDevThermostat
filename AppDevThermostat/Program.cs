@@ -16,7 +16,7 @@ namespace AppDevThermostat
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new addButton_Click());
+            Application.Run(new HeliosForm());
         }
     }
 }

@@ -1,14 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\2519989\\Documents\\New folder\\AppDevThermostat\\",
+  "WorkspaceRootPath": "C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{151D4A51-14F7-4428-933E-2C21EF9E5DFE}|AppDevThermostat\\AppDevThermostat.csproj|c:\\users\\2519989\\documents\\new folder\\appdevthermostat\\appdevthermostat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{151D4A51-14F7-4428-933E-2C21EF9E5DFE}|AppDevThermostat\\AppDevThermostat.csproj|C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\appdevthermostat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151D4A51-14F7-4428-933E-2C21EF9E5DFE}|AppDevThermostat\\AppDevThermostat.csproj|solutionrelative:appdevthermostat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151D4A51-14F7-4428-933E-2C21EF9E5DFE}|AppDevThermostat\\AppDevThermostat.csproj|C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\appdevthermostat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{151D4A51-14F7-4428-933E-2C21EF9E5DFE}|AppDevThermostat\\AppDevThermostat.csproj|solutionrelative:appdevthermostat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{151D4A51-14F7-4428-933E-2C21EF9E5DFE}|AppDevThermostat\\AppDevThermostat.csproj|c:\\users\\2519989\\documents\\new folder\\appdevthermostat\\appdevthermostat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{151D4A51-14F7-4428-933E-2C21EF9E5DFE}|AppDevThermostat\\AppDevThermostat.csproj|solutionrelative:appdevthermostat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{151D4A51-14F7-4428-933E-2C21EF9E5DFE}|AppDevThermostat\\AppDevThermostat.csproj|C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\appdevthermostat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151D4A51-14F7-4428-933E-2C21EF9E5DFE}|AppDevThermostat\\AppDevThermostat.csproj|solutionrelative:appdevthermostat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151D4A51-14F7-4428-933E-2C21EF9E5DFE}|AppDevThermostat\\AppDevThermostat.csproj|c:\\users\\mp\\source\\repos\\mp-vc\\appdevthermostat\\appdevthermostat\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151D4A51-14F7-4428-933E-2C21EF9E5DFE}|AppDevThermostat\\AppDevThermostat.csproj|solutionrelative:appdevthermostat\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +26,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\2519989\\Documents\\New folder\\AppDevThermostat\\AppDevThermostat\\Form1.cs",
-              "RelativeDocumentMoniker": "AppDevThermostat\\Form1.cs",
-              "ToolTip": "C:\\Users\\2519989\\Documents\\New folder\\AppDevThermostat\\AppDevThermostat\\Form1.cs",
-              "RelativeToolTip": "AppDevThermostat\\Form1.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\AppDevThermostat\\Program.cs",
+              "RelativeDocumentMoniker": "AppDevThermostat\\Program.cs",
+              "ToolTip": "C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\AppDevThermostat\\Program.cs",
+              "RelativeToolTip": "AppDevThermostat\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T17:49:09.149Z",
+              "WhenOpened": "2026-12-05T22:48:08.062Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\AppDevThermostat\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "AppDevThermostat\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\AppDevThermostat\\Form1.Designer.cs",
+              "RelativeToolTip": "AppDevThermostat\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPMCAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T22:18:21.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\2519989\\Documents\\New folder\\AppDevThermostat\\AppDevThermostat\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\AppDevThermostat\\Form1.cs",
               "RelativeDocumentMoniker": "AppDevThermostat\\Form1.cs",
-              "ToolTip": "C:\\Users\\2519989\\Documents\\New folder\\AppDevThermostat\\AppDevThermostat\\Form1.cs [Design]",
+              "ToolTip": "C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\AppDevThermostat\\Form1.cs [Design]",
               "RelativeToolTip": "AppDevThermostat\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T17:07:50.447Z",
+              "WhenOpened": "2026-12-05T22:22:50.719Z",
               "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\AppDevThermostat\\Form1.cs",
+              "RelativeDocumentMoniker": "AppDevThermostat\\Form1.cs",
+              "ToolTip": "C:\\Users\\mp\\source\\repos\\MP-VC\\AppDevThermostat\\AppDevThermostat\\Form1.cs",
+              "RelativeToolTip": "AppDevThermostat\\Form1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAASwBcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T22:19:34.546Z",
+              "EditorCaption": ""
             }
           ]
         }

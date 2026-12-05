@@ -7,3 +7,13 @@ C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThe
 C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.csproj.CoreCompileInputs.cache
 C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.exe
 C:\Users\2562879\Downloads\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.pdb
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\bin\Debug\AppDevThermostat.exe.config
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\bin\Debug\AppDevThermostat.exe
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\bin\Debug\AppDevThermostat.pdb
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.csproj.AssemblyReference.cache
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.Properties.Resources.resources
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.csproj.GenerateResource.cache
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.csproj.CoreCompileInputs.cache
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.exe
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.pdb
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.HeliosForm.resources
