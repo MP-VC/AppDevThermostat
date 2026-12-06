@@ -117,4 +117,1711 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="&gt;&gt;DashboardGrid.Name" xml:space="preserve">
+    <value>DashboardGrid</value>
+  </data>
+  <data name="&gt;&gt;DashboardGrid.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;DashboardGrid.Parent" xml:space="preserve">
+    <value>DashboardTab</value>
+  </data>
+  <data name="&gt;&gt;DashboardGrid.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="DashboardTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 22</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="DashboardTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="DashboardTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>792, 424</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="DashboardTab.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="DashboardTab.Text" xml:space="preserve">
+    <value>Dashboard</value>
+  </data>
+  <data name="&gt;&gt;DashboardTab.Name" xml:space="preserve">
+    <value>DashboardTab</value>
+  </data>
+  <data name="&gt;&gt;DashboardTab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;DashboardTab.Parent" xml:space="preserve">
+    <value>TabMenu</value>
+  </data>
+  <data name="&gt;&gt;DashboardTab.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="DeleteRoomButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>257, 189</value>
+  </data>
+  <data name="DeleteRoomButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 26</value>
+  </data>
+  <data name="DeleteRoomButton.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="DeleteRoomButton.Text" xml:space="preserve">
+    <value>Delete Room</value>
+  </data>
+  <data name="&gt;&gt;DeleteRoomButton.Name" xml:space="preserve">
+    <value>DeleteRoomButton</value>
+  </data>
+  <data name="&gt;&gt;DeleteRoomButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;DeleteRoomButton.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;DeleteRoomButton.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="EditRoomButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>151, 189</value>
+  </data>
+  <data name="EditRoomButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 26</value>
+  </data>
+  <data name="EditRoomButton.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="EditRoomButton.Text" xml:space="preserve">
+    <value>Edit Room</value>
+  </data>
+  <data name="&gt;&gt;EditRoomButton.Name" xml:space="preserve">
+    <value>EditRoomButton</value>
+  </data>
+  <data name="&gt;&gt;EditRoomButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;EditRoomButton.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;EditRoomButton.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="AddRoomButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>45, 189</value>
+  </data>
+  <data name="AddRoomButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>95, 26</value>
+  </data>
+  <data name="AddRoomButton.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="AddRoomButton.Text" xml:space="preserve">
+    <value>Add Room</value>
+  </data>
+  <data name="&gt;&gt;AddRoomButton.Name" xml:space="preserve">
+    <value>AddRoomButton</value>
+  </data>
+  <data name="&gt;&gt;AddRoomButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AddRoomButton.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;AddRoomButton.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="DesiredTempLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="DesiredTempLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>446, 69</value>
+  </data>
+  <data name="DesiredTempLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 13</value>
+  </data>
+  <data name="DesiredTempLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="DesiredTempLabel.Text" xml:space="preserve">
+    <value>Desired Temperature:</value>
+  </data>
+  <data name="&gt;&gt;DesiredTempLabel.Name" xml:space="preserve">
+    <value>DesiredTempLabel</value>
+  </data>
+  <data name="&gt;&gt;DesiredTempLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;DesiredTempLabel.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;DesiredTempLabel.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="CurrentTempLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="CurrentTempLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>446, 39</value>
+  </data>
+  <data name="CurrentTempLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>107, 13</value>
+  </data>
+  <data name="CurrentTempLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="CurrentTempLabel.Text" xml:space="preserve">
+    <value>Current Temperature:</value>
+  </data>
+  <data name="&gt;&gt;CurrentTempLabel.Name" xml:space="preserve">
+    <value>CurrentTempLabel</value>
+  </data>
+  <data name="&gt;&gt;CurrentTempLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;CurrentTempLabel.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;CurrentTempLabel.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="DesiredTempNumUpDown.Location" type="System.Drawing.Point, System.Drawing">
+    <value>579, 66</value>
+  </data>
+  <data name="DesiredTempNumUpDown.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 20</value>
+  </data>
+  <data name="DesiredTempNumUpDown.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;DesiredTempNumUpDown.Name" xml:space="preserve">
+    <value>DesiredTempNumUpDown</value>
+  </data>
+  <data name="&gt;&gt;DesiredTempNumUpDown.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;DesiredTempNumUpDown.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;DesiredTempNumUpDown.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="CurrentTempNumUpDown.Location" type="System.Drawing.Point, System.Drawing">
+    <value>579, 36</value>
+  </data>
+  <data name="CurrentTempNumUpDown.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 20</value>
+  </data>
+  <data name="CurrentTempNumUpDown.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;CurrentTempNumUpDown.Name" xml:space="preserve">
+    <value>CurrentTempNumUpDown</value>
+  </data>
+  <data name="&gt;&gt;CurrentTempNumUpDown.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;CurrentTempNumUpDown.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;CurrentTempNumUpDown.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="RoomTypeCBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>171, 133</value>
+  </data>
+  <data name="RoomTypeCBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 21</value>
+  </data>
+  <data name="RoomTypeCBox.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;RoomTypeCBox.Name" xml:space="preserve">
+    <value>RoomTypeCBox</value>
+  </data>
+  <data name="&gt;&gt;RoomTypeCBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RoomTypeCBox.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;RoomTypeCBox.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="FloorTXTBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>171, 99</value>
+  </data>
+  <data name="FloorTXTBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 20</value>
+  </data>
+  <data name="FloorTXTBox.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;FloorTXTBox.Name" xml:space="preserve">
+    <value>FloorTXTBox</value>
+  </data>
+  <data name="&gt;&gt;FloorTXTBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FloorTXTBox.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;FloorTXTBox.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="RoomNameTXTBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>171, 65</value>
+  </data>
+  <data name="RoomNameTXTBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 20</value>
+  </data>
+  <data name="RoomNameTXTBox.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;RoomNameTXTBox.Name" xml:space="preserve">
+    <value>RoomNameTXTBox</value>
+  </data>
+  <data name="&gt;&gt;RoomNameTXTBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RoomNameTXTBox.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;RoomNameTXTBox.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="RoomNumTXTBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>171, 35</value>
+  </data>
+  <data name="RoomNumTXTBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 20</value>
+  </data>
+  <data name="RoomNumTXTBox.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;RoomNumTXTBox.Name" xml:space="preserve">
+    <value>RoomNumTXTBox</value>
+  </data>
+  <data name="&gt;&gt;RoomNumTXTBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RoomNumTXTBox.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;RoomNumTXTBox.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="RoomTypeLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="RoomTypeLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>42, 136</value>
+  </data>
+  <data name="RoomTypeLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>65, 13</value>
+  </data>
+  <data name="RoomTypeLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="RoomTypeLabel.Text" xml:space="preserve">
+    <value>Room Type:</value>
+  </data>
+  <data name="&gt;&gt;RoomTypeLabel.Name" xml:space="preserve">
+    <value>RoomTypeLabel</value>
+  </data>
+  <data name="&gt;&gt;RoomTypeLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RoomTypeLabel.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;RoomTypeLabel.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="FloorLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="FloorLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>42, 102</value>
+  </data>
+  <data name="FloorLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 13</value>
+  </data>
+  <data name="FloorLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="FloorLabel.Text" xml:space="preserve">
+    <value>Floor:</value>
+  </data>
+  <data name="&gt;&gt;FloorLabel.Name" xml:space="preserve">
+    <value>FloorLabel</value>
+  </data>
+  <data name="&gt;&gt;FloorLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FloorLabel.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;FloorLabel.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="RoomNameLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="RoomNameLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>42, 68</value>
+  </data>
+  <data name="RoomNameLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>69, 13</value>
+  </data>
+  <data name="RoomNameLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="RoomNameLabel.Text" xml:space="preserve">
+    <value>Room Name:</value>
+  </data>
+  <data name="&gt;&gt;RoomNameLabel.Name" xml:space="preserve">
+    <value>RoomNameLabel</value>
+  </data>
+  <data name="&gt;&gt;RoomNameLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RoomNameLabel.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;RoomNameLabel.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="RoomNumLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="RoomNumLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>42, 38</value>
+  </data>
+  <data name="RoomNumLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 13</value>
+  </data>
+  <data name="RoomNumLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="RoomNumLabel.Text" xml:space="preserve">
+    <value>Room Number:</value>
+  </data>
+  <data name="&gt;&gt;RoomNumLabel.Name" xml:space="preserve">
+    <value>RoomNumLabel</value>
+  </data>
+  <data name="&gt;&gt;RoomNumLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RoomNumLabel.Parent" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;RoomNumLabel.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="RoomsTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 22</value>
+  </data>
+  <data name="RoomsTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="RoomsTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>792, 424</value>
+  </data>
+  <data name="RoomsTab.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="RoomsTab.Text" xml:space="preserve">
+    <value>Rooms</value>
+  </data>
+  <data name="&gt;&gt;RoomsTab.Name" xml:space="preserve">
+    <value>RoomsTab</value>
+  </data>
+  <data name="&gt;&gt;RoomsTab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RoomsTab.Parent" xml:space="preserve">
+    <value>TabMenu</value>
+  </data>
+  <data name="&gt;&gt;RoomsTab.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;RDStatusLBL.Name" xml:space="preserve">
+    <value>RDStatusLBL</value>
+  </data>
+  <data name="&gt;&gt;RDStatusLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RDStatusLBL.Parent" xml:space="preserve">
+    <value>RoomDetailTab</value>
+  </data>
+  <data name="&gt;&gt;RDStatusLBL.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;RDDesiredTempLBL.Name" xml:space="preserve">
+    <value>RDDesiredTempLBL</value>
+  </data>
+  <data name="&gt;&gt;RDDesiredTempLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RDDesiredTempLBL.Parent" xml:space="preserve">
+    <value>RoomDetailTab</value>
+  </data>
+  <data name="&gt;&gt;RDDesiredTempLBL.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;RDCurrentTempLBL.Name" xml:space="preserve">
+    <value>RDCurrentTempLBL</value>
+  </data>
+  <data name="&gt;&gt;RDCurrentTempLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RDCurrentTempLBL.Parent" xml:space="preserve">
+    <value>RoomDetailTab</value>
+  </data>
+  <data name="&gt;&gt;RDCurrentTempLBL.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;RDSelectRoomLBL.Name" xml:space="preserve">
+    <value>RDSelectRoomLBL</value>
+  </data>
+  <data name="&gt;&gt;RDSelectRoomLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RDSelectRoomLBL.Parent" xml:space="preserve">
+    <value>RoomDetailTab</value>
+  </data>
+  <data name="&gt;&gt;RDSelectRoomLBL.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;SelectRoomCBox.Name" xml:space="preserve">
+    <value>SelectRoomCBox</value>
+  </data>
+  <data name="&gt;&gt;SelectRoomCBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SelectRoomCBox.Parent" xml:space="preserve">
+    <value>RoomDetailTab</value>
+  </data>
+  <data name="&gt;&gt;SelectRoomCBox.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="RoomDetailTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 22</value>
+  </data>
+  <data name="RoomDetailTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="RoomDetailTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>792, 424</value>
+  </data>
+  <data name="RoomDetailTab.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="RoomDetailTab.Text" xml:space="preserve">
+    <value>Room Detail</value>
+  </data>
+  <data name="&gt;&gt;RoomDetailTab.Name" xml:space="preserve">
+    <value>RoomDetailTab</value>
+  </data>
+  <data name="&gt;&gt;RoomDetailTab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RoomDetailTab.Parent" xml:space="preserve">
+    <value>TabMenu</value>
+  </data>
+  <data name="&gt;&gt;RoomDetailTab.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;THRefreshBTN.Name" xml:space="preserve">
+    <value>THRefreshBTN</value>
+  </data>
+  <data name="&gt;&gt;THRefreshBTN.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THRefreshBTN.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THRefreshBTN.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;THGrid.Name" xml:space="preserve">
+    <value>THGrid</value>
+  </data>
+  <data name="&gt;&gt;THGrid.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THGrid.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THGrid.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;THDatePicker.Name" xml:space="preserve">
+    <value>THDatePicker</value>
+  </data>
+  <data name="&gt;&gt;THDatePicker.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DateTimePicker, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THDatePicker.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THDatePicker.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;THToLBL.Name" xml:space="preserve">
+    <value>THToLBL</value>
+  </data>
+  <data name="&gt;&gt;THToLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THToLBL.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THToLBL.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;THStartDatePicker.Name" xml:space="preserve">
+    <value>THStartDatePicker</value>
+  </data>
+  <data name="&gt;&gt;THStartDatePicker.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DateTimePicker, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THStartDatePicker.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THStartDatePicker.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;THFromLBL.Name" xml:space="preserve">
+    <value>THFromLBL</value>
+  </data>
+  <data name="&gt;&gt;THFromLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THFromLBL.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THFromLBL.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomCBox.Name" xml:space="preserve">
+    <value>THSelectRoomCBox</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomCBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomCBox.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomCBox.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomLBL.Name" xml:space="preserve">
+    <value>THSelectRoomLBL</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomLBL.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomLBL.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="TempetureHistoryTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 22</value>
+  </data>
+  <data name="TempetureHistoryTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="TempetureHistoryTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>792, 424</value>
+  </data>
+  <data name="TempetureHistoryTab.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="TempetureHistoryTab.Text" xml:space="preserve">
+    <value>Temperature History</value>
+  </data>
+  <data name="&gt;&gt;TempetureHistoryTab.Name" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;TempetureHistoryTab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TempetureHistoryTab.Parent" xml:space="preserve">
+    <value>TabMenu</value>
+  </data>
+  <data name="&gt;&gt;TempetureHistoryTab.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;ControlStatusLabel.Name" xml:space="preserve">
+    <value>ControlStatusLabel</value>
+  </data>
+  <data name="&gt;&gt;ControlStatusLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ControlStatusLabel.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;ControlStatusLabel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;TCResetBTN.Name" xml:space="preserve">
+    <value>TCResetBTN</value>
+  </data>
+  <data name="&gt;&gt;TCResetBTN.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCResetBTN.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCResetBTN.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;TCUpdateBTN.Name" xml:space="preserve">
+    <value>TCUpdateBTN</value>
+  </data>
+  <data name="&gt;&gt;TCUpdateBTN.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCUpdateBTN.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCUpdateBTN.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempNumUpDown.Name" xml:space="preserve">
+    <value>TCDesiredTempNumUpDown</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempNumUpDown.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempNumUpDown.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempNumUpDown.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempLBL.Name" xml:space="preserve">
+    <value>TCDesiredTempLBL</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempLBL.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempLBL.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempPrintLBL.Name" xml:space="preserve">
+    <value>TCCurrentTempPrintLBL</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempPrintLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempPrintLBL.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempPrintLBL.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempLBL.Name" xml:space="preserve">
+    <value>TCCurrentTempLBL</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempLBL.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempLBL.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomCBox.Name" xml:space="preserve">
+    <value>TCSelectRoomCBox</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomCBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomCBox.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomCBox.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomLBL.Name" xml:space="preserve">
+    <value>TCSelectRoomLBL</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomLBL.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomLBL.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="TemperureControlTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 22</value>
+  </data>
+  <data name="TemperureControlTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="TemperureControlTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>792, 424</value>
+  </data>
+  <data name="TemperureControlTab.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="TemperureControlTab.Text" xml:space="preserve">
+    <value>Temperature Control</value>
+  </data>
+  <data name="&gt;&gt;TemperureControlTab.Name" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TemperureControlTab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TemperureControlTab.Parent" xml:space="preserve">
+    <value>TabMenu</value>
+  </data>
+  <data name="&gt;&gt;TemperureControlTab.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;ARefreshBTN.Name" xml:space="preserve">
+    <value>ARefreshBTN</value>
+  </data>
+  <data name="&gt;&gt;ARefreshBTN.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ARefreshBTN.Parent" xml:space="preserve">
+    <value>AlertsTab</value>
+  </data>
+  <data name="&gt;&gt;ARefreshBTN.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;AlertsGrid.Name" xml:space="preserve">
+    <value>AlertsGrid</value>
+  </data>
+  <data name="&gt;&gt;AlertsGrid.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AlertsGrid.Parent" xml:space="preserve">
+    <value>AlertsTab</value>
+  </data>
+  <data name="&gt;&gt;AlertsGrid.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="AlertsTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 22</value>
+  </data>
+  <data name="AlertsTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="AlertsTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>792, 424</value>
+  </data>
+  <data name="AlertsTab.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="AlertsTab.Text" xml:space="preserve">
+    <value>Alerts</value>
+  </data>
+  <data name="&gt;&gt;AlertsTab.Name" xml:space="preserve">
+    <value>AlertsTab</value>
+  </data>
+  <data name="&gt;&gt;AlertsTab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AlertsTab.Parent" xml:space="preserve">
+    <value>TabMenu</value>
+  </data>
+  <data name="&gt;&gt;AlertsTab.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;LanguageLBL.Name" xml:space="preserve">
+    <value>LanguageLBL</value>
+  </data>
+  <data name="&gt;&gt;LanguageLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;LanguageLBL.Parent" xml:space="preserve">
+    <value>SettingTab</value>
+  </data>
+  <data name="&gt;&gt;LanguageLBL.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;LanguageCBox.Name" xml:space="preserve">
+    <value>LanguageCBox</value>
+  </data>
+  <data name="&gt;&gt;LanguageCBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;LanguageCBox.Parent" xml:space="preserve">
+    <value>SettingTab</value>
+  </data>
+  <data name="&gt;&gt;LanguageCBox.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="SettingTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 22</value>
+  </data>
+  <data name="SettingTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="SettingTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>792, 424</value>
+  </data>
+  <data name="SettingTab.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="SettingTab.Text" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="&gt;&gt;SettingTab.Name" xml:space="preserve">
+    <value>SettingTab</value>
+  </data>
+  <data name="&gt;&gt;SettingTab.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SettingTab.Parent" xml:space="preserve">
+    <value>TabMenu</value>
+  </data>
+  <data name="&gt;&gt;SettingTab.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="TabMenu.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="TabMenu.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="TabMenu.Size" type="System.Drawing.Size, System.Drawing">
+    <value>800, 450</value>
+  </data>
+  <data name="TabMenu.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;TabMenu.Name" xml:space="preserve">
+    <value>TabMenu</value>
+  </data>
+  <data name="&gt;&gt;TabMenu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TabMenu.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;TabMenu.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="DashboardGrid.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="DashboardGrid.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 10</value>
+  </data>
+  <data name="DashboardGrid.Size" type="System.Drawing.Size, System.Drawing">
+    <value>772, 404</value>
+  </data>
+  <data name="DashboardGrid.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;DashboardGrid.Name" xml:space="preserve">
+    <value>DashboardGrid</value>
+  </data>
+  <data name="&gt;&gt;DashboardGrid.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;DashboardGrid.Parent" xml:space="preserve">
+    <value>DashboardTab</value>
+  </data>
+  <data name="&gt;&gt;DashboardGrid.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="RoomNumber.HeaderText" xml:space="preserve">
+    <value>Room Number</value>
+  </data>
+  <data name="RoomName.HeaderText" xml:space="preserve">
+    <value>Room Name</value>
+  </data>
+  <data name="Current.HeaderText" xml:space="preserve">
+    <value>Current Temperature</value>
+  </data>
+  <data name="Desired.HeaderText" xml:space="preserve">
+    <value>Desired Temperature</value>
+  </data>
+  <data name="Status.HeaderText" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="RDStatusLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="RDStatusLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 154</value>
+  </data>
+  <data name="RDStatusLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>40, 13</value>
+  </data>
+  <data name="RDStatusLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="RDStatusLBL.Text" xml:space="preserve">
+    <value>Status:</value>
+  </data>
+  <data name="&gt;&gt;RDStatusLBL.Name" xml:space="preserve">
+    <value>RDStatusLBL</value>
+  </data>
+  <data name="&gt;&gt;RDStatusLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RDStatusLBL.Parent" xml:space="preserve">
+    <value>RoomDetailTab</value>
+  </data>
+  <data name="&gt;&gt;RDStatusLBL.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="RDDesiredTempLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="RDDesiredTempLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 109</value>
+  </data>
+  <data name="RDDesiredTempLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 13</value>
+  </data>
+  <data name="RDDesiredTempLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="RDDesiredTempLBL.Text" xml:space="preserve">
+    <value>Desired Temperature:</value>
+  </data>
+  <data name="&gt;&gt;RDDesiredTempLBL.Name" xml:space="preserve">
+    <value>RDDesiredTempLBL</value>
+  </data>
+  <data name="&gt;&gt;RDDesiredTempLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RDDesiredTempLBL.Parent" xml:space="preserve">
+    <value>RoomDetailTab</value>
+  </data>
+  <data name="&gt;&gt;RDDesiredTempLBL.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="RDCurrentTempLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="RDCurrentTempLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 75</value>
+  </data>
+  <data name="RDCurrentTempLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>107, 13</value>
+  </data>
+  <data name="RDCurrentTempLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="RDCurrentTempLBL.Text" xml:space="preserve">
+    <value>Current Temperature:</value>
+  </data>
+  <data name="&gt;&gt;RDCurrentTempLBL.Name" xml:space="preserve">
+    <value>RDCurrentTempLBL</value>
+  </data>
+  <data name="&gt;&gt;RDCurrentTempLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RDCurrentTempLBL.Parent" xml:space="preserve">
+    <value>RoomDetailTab</value>
+  </data>
+  <data name="&gt;&gt;RDCurrentTempLBL.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="RDSelectRoomLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="RDSelectRoomLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 30</value>
+  </data>
+  <data name="RDSelectRoomLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 13</value>
+  </data>
+  <data name="RDSelectRoomLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="RDSelectRoomLBL.Text" xml:space="preserve">
+    <value>Select Room:</value>
+  </data>
+  <data name="&gt;&gt;RDSelectRoomLBL.Name" xml:space="preserve">
+    <value>RDSelectRoomLBL</value>
+  </data>
+  <data name="&gt;&gt;RDSelectRoomLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RDSelectRoomLBL.Parent" xml:space="preserve">
+    <value>RoomDetailTab</value>
+  </data>
+  <data name="&gt;&gt;RDSelectRoomLBL.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="SelectRoomCBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>177, 23</value>
+  </data>
+  <data name="SelectRoomCBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 21</value>
+  </data>
+  <data name="SelectRoomCBox.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;SelectRoomCBox.Name" xml:space="preserve">
+    <value>SelectRoomCBox</value>
+  </data>
+  <data name="&gt;&gt;SelectRoomCBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SelectRoomCBox.Parent" xml:space="preserve">
+    <value>RoomDetailTab</value>
+  </data>
+  <data name="&gt;&gt;SelectRoomCBox.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="THRefreshBTN.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 360</value>
+  </data>
+  <data name="THRefreshBTN.Size" type="System.Drawing.Size, System.Drawing">
+    <value>110, 28</value>
+  </data>
+  <data name="THRefreshBTN.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="THRefreshBTN.Text" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="&gt;&gt;THRefreshBTN.Name" xml:space="preserve">
+    <value>THRefreshBTN</value>
+  </data>
+  <data name="&gt;&gt;THRefreshBTN.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THRefreshBTN.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THRefreshBTN.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="THGrid.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 105</value>
+  </data>
+  <data name="THGrid.Size" type="System.Drawing.Size, System.Drawing">
+    <value>735, 245</value>
+  </data>
+  <data name="THGrid.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;THGrid.Name" xml:space="preserve">
+    <value>THGrid</value>
+  </data>
+  <data name="&gt;&gt;THGrid.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THGrid.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THGrid.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Date.HeaderText" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Time.HeaderText" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="Temperature.HeaderText" xml:space="preserve">
+    <value>Temperature (°C)</value>
+  </data>
+  <data name="THDatePicker.Location" type="System.Drawing.Point, System.Drawing">
+    <value>373, 61</value>
+  </data>
+  <data name="THDatePicker.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 20</value>
+  </data>
+  <data name="THDatePicker.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;THDatePicker.Name" xml:space="preserve">
+    <value>THDatePicker</value>
+  </data>
+  <data name="&gt;&gt;THDatePicker.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DateTimePicker, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THDatePicker.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THDatePicker.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="THToLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="THToLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>320, 65</value>
+  </data>
+  <data name="THToLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 13</value>
+  </data>
+  <data name="THToLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="THToLBL.Text" xml:space="preserve">
+    <value>To:</value>
+  </data>
+  <data name="&gt;&gt;THToLBL.Name" xml:space="preserve">
+    <value>THToLBL</value>
+  </data>
+  <data name="&gt;&gt;THToLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THToLBL.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THToLBL.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="THStartDatePicker.Location" type="System.Drawing.Point, System.Drawing">
+    <value>152, 61</value>
+  </data>
+  <data name="THStartDatePicker.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 20</value>
+  </data>
+  <data name="THStartDatePicker.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;THStartDatePicker.Name" xml:space="preserve">
+    <value>THStartDatePicker</value>
+  </data>
+  <data name="&gt;&gt;THStartDatePicker.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DateTimePicker, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THStartDatePicker.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THStartDatePicker.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="THFromLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="THFromLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 65</value>
+  </data>
+  <data name="THFromLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 13</value>
+  </data>
+  <data name="THFromLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="THFromLBL.Text" xml:space="preserve">
+    <value>From:</value>
+  </data>
+  <data name="&gt;&gt;THFromLBL.Name" xml:space="preserve">
+    <value>THFromLBL</value>
+  </data>
+  <data name="&gt;&gt;THFromLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THFromLBL.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THFromLBL.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="THSelectRoomCBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>152, 21</value>
+  </data>
+  <data name="THSelectRoomCBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 21</value>
+  </data>
+  <data name="THSelectRoomCBox.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomCBox.Name" xml:space="preserve">
+    <value>THSelectRoomCBox</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomCBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomCBox.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomCBox.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="THSelectRoomLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="THSelectRoomLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 25</value>
+  </data>
+  <data name="THSelectRoomLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 13</value>
+  </data>
+  <data name="THSelectRoomLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="THSelectRoomLBL.Text" xml:space="preserve">
+    <value>Select Room:</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomLBL.Name" xml:space="preserve">
+    <value>THSelectRoomLBL</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomLBL.Parent" xml:space="preserve">
+    <value>TempetureHistoryTab</value>
+  </data>
+  <data name="&gt;&gt;THSelectRoomLBL.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="ControlStatusLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="ControlStatusLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 250</value>
+  </data>
+  <data name="ControlStatusLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>0, 13</value>
+  </data>
+  <data name="ControlStatusLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;ControlStatusLabel.Name" xml:space="preserve">
+    <value>ControlStatusLabel</value>
+  </data>
+  <data name="&gt;&gt;ControlStatusLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ControlStatusLabel.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;ControlStatusLabel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="TCResetBTN.Location" type="System.Drawing.Point, System.Drawing">
+    <value>200, 195</value>
+  </data>
+  <data name="TCResetBTN.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 30</value>
+  </data>
+  <data name="TCResetBTN.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="TCResetBTN.Text" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="&gt;&gt;TCResetBTN.Name" xml:space="preserve">
+    <value>TCResetBTN</value>
+  </data>
+  <data name="&gt;&gt;TCResetBTN.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCResetBTN.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCResetBTN.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="TCUpdateBTN.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 195</value>
+  </data>
+  <data name="TCUpdateBTN.Size" type="System.Drawing.Size, System.Drawing">
+    <value>160, 30</value>
+  </data>
+  <data name="TCUpdateBTN.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="TCUpdateBTN.Text" xml:space="preserve">
+    <value>Update Temperature</value>
+  </data>
+  <data name="&gt;&gt;TCUpdateBTN.Name" xml:space="preserve">
+    <value>TCUpdateBTN</value>
+  </data>
+  <data name="&gt;&gt;TCUpdateBTN.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCUpdateBTN.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCUpdateBTN.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="TCDesiredTempNumUpDown.Location" type="System.Drawing.Point, System.Drawing">
+    <value>230, 136</value>
+  </data>
+  <data name="TCDesiredTempNumUpDown.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 20</value>
+  </data>
+  <data name="TCDesiredTempNumUpDown.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempNumUpDown.Name" xml:space="preserve">
+    <value>TCDesiredTempNumUpDown</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempNumUpDown.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempNumUpDown.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempNumUpDown.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="TCDesiredTempLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="TCDesiredTempLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 140</value>
+  </data>
+  <data name="TCDesiredTempLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 13</value>
+  </data>
+  <data name="TCDesiredTempLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="TCDesiredTempLBL.Text" xml:space="preserve">
+    <value>Desired Temperature:</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempLBL.Name" xml:space="preserve">
+    <value>TCDesiredTempLBL</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempLBL.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCDesiredTempLBL.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="TCCurrentTempPrintLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="TCCurrentTempPrintLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>230, 95</value>
+  </data>
+  <data name="TCCurrentTempPrintLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>27, 13</value>
+  </data>
+  <data name="TCCurrentTempPrintLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="TCCurrentTempPrintLBL.Text" xml:space="preserve">
+    <value>-- °C</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempPrintLBL.Name" xml:space="preserve">
+    <value>TCCurrentTempPrintLBL</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempPrintLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempPrintLBL.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempPrintLBL.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="TCCurrentTempLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="TCCurrentTempLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 95</value>
+  </data>
+  <data name="TCCurrentTempLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>107, 13</value>
+  </data>
+  <data name="TCCurrentTempLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="TCCurrentTempLBL.Text" xml:space="preserve">
+    <value>Current Temperature:</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempLBL.Name" xml:space="preserve">
+    <value>TCCurrentTempLBL</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempLBL.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCCurrentTempLBL.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="TCSelectRoomCBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>180, 31</value>
+  </data>
+  <data name="TCSelectRoomCBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>200, 21</value>
+  </data>
+  <data name="TCSelectRoomCBox.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomCBox.Name" xml:space="preserve">
+    <value>TCSelectRoomCBox</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomCBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomCBox.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomCBox.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="TCSelectRoomLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="TCSelectRoomLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 35</value>
+  </data>
+  <data name="TCSelectRoomLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 13</value>
+  </data>
+  <data name="TCSelectRoomLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TCSelectRoomLBL.Text" xml:space="preserve">
+    <value>Select Room:</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomLBL.Name" xml:space="preserve">
+    <value>TCSelectRoomLBL</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomLBL.Parent" xml:space="preserve">
+    <value>TemperureControlTab</value>
+  </data>
+  <data name="&gt;&gt;TCSelectRoomLBL.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="ARefreshBTN.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 325</value>
+  </data>
+  <data name="ARefreshBTN.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 28</value>
+  </data>
+  <data name="ARefreshBTN.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="ARefreshBTN.Text" xml:space="preserve">
+    <value>Refresh Alerts</value>
+  </data>
+  <data name="&gt;&gt;ARefreshBTN.Name" xml:space="preserve">
+    <value>ARefreshBTN</value>
+  </data>
+  <data name="&gt;&gt;ARefreshBTN.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ARefreshBTN.Parent" xml:space="preserve">
+    <value>AlertsTab</value>
+  </data>
+  <data name="&gt;&gt;ARefreshBTN.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="AlertsGrid.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 13</value>
+  </data>
+  <data name="AlertsGrid.Size" type="System.Drawing.Size, System.Drawing">
+    <value>766, 300</value>
+  </data>
+  <data name="AlertsGrid.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;AlertsGrid.Name" xml:space="preserve">
+    <value>AlertsGrid</value>
+  </data>
+  <data name="&gt;&gt;AlertsGrid.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AlertsGrid.Parent" xml:space="preserve">
+    <value>AlertsTab</value>
+  </data>
+  <data name="&gt;&gt;AlertsGrid.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="AlertsRoomNumberColumn.HeaderText" xml:space="preserve">
+    <value>Room Number</value>
+  </data>
+  <data name="AlertsRoomNameColumn.HeaderText" xml:space="preserve">
+    <value>Room Name</value>
+  </data>
+  <data name="AlertsCurrentColumn.HeaderText" xml:space="preserve">
+    <value>Current Temperature</value>
+  </data>
+  <data name="AlertsDesiredColumn.HeaderText" xml:space="preserve">
+    <value>Desired Temperature</value>
+  </data>
+  <data name="AlertsStatusColumn.HeaderText" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="LanguageLBL.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="LanguageLBL.Location" type="System.Drawing.Point, System.Drawing">
+    <value>214, 105</value>
+  </data>
+  <data name="LanguageLBL.Size" type="System.Drawing.Size, System.Drawing">
+    <value>58, 13</value>
+  </data>
+  <data name="LanguageLBL.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="LanguageLBL.Text" xml:space="preserve">
+    <value>Language:</value>
+  </data>
+  <data name="&gt;&gt;LanguageLBL.Name" xml:space="preserve">
+    <value>LanguageLBL</value>
+  </data>
+  <data name="&gt;&gt;LanguageLBL.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;LanguageLBL.Parent" xml:space="preserve">
+    <value>SettingTab</value>
+  </data>
+  <data name="&gt;&gt;LanguageLBL.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="LanguageCBox.Items" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="LanguageCBox.Items1" xml:space="preserve">
+    <value>Francais</value>
+  </data>
+  <data name="LanguageCBox.Items2" xml:space="preserve">
+    <value>Espagnol</value>
+  </data>
+  <data name="LanguageCBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>214, 136</value>
+  </data>
+  <data name="LanguageCBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>121, 21</value>
+  </data>
+  <data name="LanguageCBox.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;LanguageCBox.Name" xml:space="preserve">
+    <value>LanguageCBox</value>
+  </data>
+  <data name="&gt;&gt;LanguageCBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;LanguageCBox.Parent" xml:space="preserve">
+    <value>SettingTab</value>
+  </data>
+  <data name="&gt;&gt;LanguageCBox.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>800, 450</value>
+  </data>
+  <data name="$this.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>650, 400</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>HELIOS</value>
+  </data>
+  <data name="&gt;&gt;RoomNumber.Name" xml:space="preserve">
+    <value>RoomNumber</value>
+  </data>
+  <data name="&gt;&gt;RoomNumber.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RoomName.Name" xml:space="preserve">
+    <value>RoomName</value>
+  </data>
+  <data name="&gt;&gt;RoomName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Current.Name" xml:space="preserve">
+    <value>Current</value>
+  </data>
+  <data name="&gt;&gt;Current.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Desired.Name" xml:space="preserve">
+    <value>Desired</value>
+  </data>
+  <data name="&gt;&gt;Desired.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Status.Name" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="&gt;&gt;Status.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Date.Name" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="&gt;&gt;Date.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Time.Name" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="&gt;&gt;Time.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Temperature.Name" xml:space="preserve">
+    <value>Temperature</value>
+  </data>
+  <data name="&gt;&gt;Temperature.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AlertsRoomNumberColumn.Name" xml:space="preserve">
+    <value>AlertsRoomNumberColumn</value>
+  </data>
+  <data name="&gt;&gt;AlertsRoomNumberColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AlertsRoomNameColumn.Name" xml:space="preserve">
+    <value>AlertsRoomNameColumn</value>
+  </data>
+  <data name="&gt;&gt;AlertsRoomNameColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AlertsCurrentColumn.Name" xml:space="preserve">
+    <value>AlertsCurrentColumn</value>
+  </data>
+  <data name="&gt;&gt;AlertsCurrentColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AlertsDesiredColumn.Name" xml:space="preserve">
+    <value>AlertsDesiredColumn</value>
+  </data>
+  <data name="&gt;&gt;AlertsDesiredColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;AlertsStatusColumn.Name" xml:space="preserve">
+    <value>AlertsStatusColumn</value>
+  </data>
+  <data name="&gt;&gt;AlertsStatusColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>HeliosForm</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
 </root>

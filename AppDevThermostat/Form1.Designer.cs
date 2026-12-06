@@ -24,6 +24,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(HeliosForm));
             this.TabMenu = new System.Windows.Forms.TabControl();
             this.DashboardTab = new System.Windows.Forms.TabPage();
             this.DashboardGrid = new System.Windows.Forms.DataGridView();
@@ -84,6 +85,9 @@
             this.AlertsCurrentColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.AlertsDesiredColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.AlertsStatusColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.SettingTab = new System.Windows.Forms.TabPage();
+            this.LanguageLBL = new System.Windows.Forms.Label();
+            this.LanguageCBox = new System.Windows.Forms.ComboBox();
             this.TabMenu.SuspendLayout();
             this.DashboardTab.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.DashboardGrid)).BeginInit();
@@ -97,6 +101,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.TCDesiredTempNumUpDown)).BeginInit();
             this.AlertsTab.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.AlertsGrid)).BeginInit();
+            this.SettingTab.SuspendLayout();
             this.SuspendLayout();
             // 
             // TabMenu
@@ -107,22 +112,16 @@
             this.TabMenu.Controls.Add(this.TempetureHistoryTab);
             this.TabMenu.Controls.Add(this.TemperureControlTab);
             this.TabMenu.Controls.Add(this.AlertsTab);
-            this.TabMenu.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.TabMenu.Location = new System.Drawing.Point(0, 0);
+            this.TabMenu.Controls.Add(this.SettingTab);
+            resources.ApplyResources(this.TabMenu, "TabMenu");
             this.TabMenu.Name = "TabMenu";
             this.TabMenu.SelectedIndex = 0;
-            this.TabMenu.Size = new System.Drawing.Size(800, 450);
-            this.TabMenu.TabIndex = 0;
             // 
             // DashboardTab
             // 
             this.DashboardTab.Controls.Add(this.DashboardGrid);
-            this.DashboardTab.Location = new System.Drawing.Point(4, 22);
+            resources.ApplyResources(this.DashboardTab, "DashboardTab");
             this.DashboardTab.Name = "DashboardTab";
-            this.DashboardTab.Padding = new System.Windows.Forms.Padding(10);
-            this.DashboardTab.Size = new System.Drawing.Size(792, 424);
-            this.DashboardTab.TabIndex = 0;
-            this.DashboardTab.Text = "Dashboard";
             this.DashboardTab.UseVisualStyleBackColor = true;
             // 
             // DashboardGrid
@@ -137,43 +136,40 @@
             this.Current,
             this.Desired,
             this.Status});
-            this.DashboardGrid.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.DashboardGrid.Location = new System.Drawing.Point(10, 10);
+            resources.ApplyResources(this.DashboardGrid, "DashboardGrid");
             this.DashboardGrid.MultiSelect = false;
             this.DashboardGrid.Name = "DashboardGrid";
             this.DashboardGrid.ReadOnly = true;
             this.DashboardGrid.RowHeadersVisible = false;
             this.DashboardGrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.DashboardGrid.Size = new System.Drawing.Size(772, 404);
-            this.DashboardGrid.TabIndex = 0;
             // 
             // RoomNumber
             // 
-            this.RoomNumber.HeaderText = "Room Number";
+            resources.ApplyResources(this.RoomNumber, "RoomNumber");
             this.RoomNumber.Name = "RoomNumber";
             this.RoomNumber.ReadOnly = true;
             // 
             // RoomName
             // 
-            this.RoomName.HeaderText = "Room Name";
+            resources.ApplyResources(this.RoomName, "RoomName");
             this.RoomName.Name = "RoomName";
             this.RoomName.ReadOnly = true;
             // 
             // Current
             // 
-            this.Current.HeaderText = "Current Temperature";
+            resources.ApplyResources(this.Current, "Current");
             this.Current.Name = "Current";
             this.Current.ReadOnly = true;
             // 
             // Desired
             // 
-            this.Desired.HeaderText = "Desired Temperature";
+            resources.ApplyResources(this.Desired, "Desired");
             this.Desired.Name = "Desired";
             this.Desired.ReadOnly = true;
             // 
             // Status
             // 
-            this.Status.HeaderText = "Status";
+            resources.ApplyResources(this.Status, "Status");
             this.Status.Name = "Status";
             this.Status.ReadOnly = true;
             // 
@@ -194,63 +190,42 @@
             this.RoomsTab.Controls.Add(this.FloorLabel);
             this.RoomsTab.Controls.Add(this.RoomNameLabel);
             this.RoomsTab.Controls.Add(this.RoomNumLabel);
-            this.RoomsTab.Location = new System.Drawing.Point(4, 22);
+            resources.ApplyResources(this.RoomsTab, "RoomsTab");
             this.RoomsTab.Name = "RoomsTab";
-            this.RoomsTab.Padding = new System.Windows.Forms.Padding(3);
-            this.RoomsTab.Size = new System.Drawing.Size(792, 424);
-            this.RoomsTab.TabIndex = 1;
-            this.RoomsTab.Text = "Rooms";
             this.RoomsTab.UseVisualStyleBackColor = true;
             // 
             // DeleteRoomButton
             // 
-            this.DeleteRoomButton.Location = new System.Drawing.Point(257, 189);
+            resources.ApplyResources(this.DeleteRoomButton, "DeleteRoomButton");
             this.DeleteRoomButton.Name = "DeleteRoomButton";
-            this.DeleteRoomButton.Size = new System.Drawing.Size(95, 26);
-            this.DeleteRoomButton.TabIndex = 14;
-            this.DeleteRoomButton.Text = "Delete Room";
             this.DeleteRoomButton.UseVisualStyleBackColor = true;
             // 
             // EditRoomButton
             // 
-            this.EditRoomButton.Location = new System.Drawing.Point(151, 189);
+            resources.ApplyResources(this.EditRoomButton, "EditRoomButton");
             this.EditRoomButton.Name = "EditRoomButton";
-            this.EditRoomButton.Size = new System.Drawing.Size(95, 26);
-            this.EditRoomButton.TabIndex = 13;
-            this.EditRoomButton.Text = "Edit Room";
             this.EditRoomButton.UseVisualStyleBackColor = true;
             // 
             // AddRoomButton
             // 
-            this.AddRoomButton.Location = new System.Drawing.Point(45, 189);
+            resources.ApplyResources(this.AddRoomButton, "AddRoomButton");
             this.AddRoomButton.Name = "AddRoomButton";
-            this.AddRoomButton.Size = new System.Drawing.Size(95, 26);
-            this.AddRoomButton.TabIndex = 12;
-            this.AddRoomButton.Text = "Add Room";
             this.AddRoomButton.UseVisualStyleBackColor = true;
             // 
             // DesiredTempLabel
             // 
-            this.DesiredTempLabel.AutoSize = true;
-            this.DesiredTempLabel.Location = new System.Drawing.Point(446, 69);
+            resources.ApplyResources(this.DesiredTempLabel, "DesiredTempLabel");
             this.DesiredTempLabel.Name = "DesiredTempLabel";
-            this.DesiredTempLabel.Size = new System.Drawing.Size(109, 13);
-            this.DesiredTempLabel.TabIndex = 11;
-            this.DesiredTempLabel.Text = "Desired Temperature:";
             // 
             // CurrentTempLabel
             // 
-            this.CurrentTempLabel.AutoSize = true;
-            this.CurrentTempLabel.Location = new System.Drawing.Point(446, 39);
+            resources.ApplyResources(this.CurrentTempLabel, "CurrentTempLabel");
             this.CurrentTempLabel.Name = "CurrentTempLabel";
-            this.CurrentTempLabel.Size = new System.Drawing.Size(107, 13);
-            this.CurrentTempLabel.TabIndex = 10;
-            this.CurrentTempLabel.Text = "Current Temperature:";
             // 
             // DesiredTempNumUpDown
             // 
             this.DesiredTempNumUpDown.DecimalPlaces = 1;
-            this.DesiredTempNumUpDown.Location = new System.Drawing.Point(559, 66);
+            resources.ApplyResources(this.DesiredTempNumUpDown, "DesiredTempNumUpDown");
             this.DesiredTempNumUpDown.Maximum = new decimal(new int[] {
             60,
             0,
@@ -262,13 +237,11 @@
             0,
             -2147483648});
             this.DesiredTempNumUpDown.Name = "DesiredTempNumUpDown";
-            this.DesiredTempNumUpDown.Size = new System.Drawing.Size(120, 20);
-            this.DesiredTempNumUpDown.TabIndex = 9;
             // 
             // CurrentTempNumUpDown
             // 
             this.CurrentTempNumUpDown.DecimalPlaces = 1;
-            this.CurrentTempNumUpDown.Location = new System.Drawing.Point(559, 36);
+            resources.ApplyResources(this.CurrentTempNumUpDown, "CurrentTempNumUpDown");
             this.CurrentTempNumUpDown.Maximum = new decimal(new int[] {
             60,
             0,
@@ -280,74 +253,48 @@
             0,
             -2147483648});
             this.CurrentTempNumUpDown.Name = "CurrentTempNumUpDown";
-            this.CurrentTempNumUpDown.Size = new System.Drawing.Size(120, 20);
-            this.CurrentTempNumUpDown.TabIndex = 8;
             // 
             // RoomTypeCBox
             // 
             this.RoomTypeCBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.RoomTypeCBox.FormattingEnabled = true;
-            this.RoomTypeCBox.Location = new System.Drawing.Point(132, 133);
+            resources.ApplyResources(this.RoomTypeCBox, "RoomTypeCBox");
             this.RoomTypeCBox.Name = "RoomTypeCBox";
-            this.RoomTypeCBox.Size = new System.Drawing.Size(150, 21);
-            this.RoomTypeCBox.TabIndex = 7;
             // 
             // FloorTXTBox
             // 
-            this.FloorTXTBox.Location = new System.Drawing.Point(132, 99);
+            resources.ApplyResources(this.FloorTXTBox, "FloorTXTBox");
             this.FloorTXTBox.Name = "FloorTXTBox";
-            this.FloorTXTBox.Size = new System.Drawing.Size(150, 20);
-            this.FloorTXTBox.TabIndex = 6;
             // 
             // RoomNameTXTBox
             // 
-            this.RoomNameTXTBox.Location = new System.Drawing.Point(132, 65);
+            resources.ApplyResources(this.RoomNameTXTBox, "RoomNameTXTBox");
             this.RoomNameTXTBox.Name = "RoomNameTXTBox";
-            this.RoomNameTXTBox.Size = new System.Drawing.Size(150, 20);
-            this.RoomNameTXTBox.TabIndex = 5;
             // 
             // RoomNumTXTBox
             // 
-            this.RoomNumTXTBox.Location = new System.Drawing.Point(132, 35);
+            resources.ApplyResources(this.RoomNumTXTBox, "RoomNumTXTBox");
             this.RoomNumTXTBox.Name = "RoomNumTXTBox";
-            this.RoomNumTXTBox.Size = new System.Drawing.Size(150, 20);
-            this.RoomNumTXTBox.TabIndex = 4;
             // 
             // RoomTypeLabel
             // 
-            this.RoomTypeLabel.AutoSize = true;
-            this.RoomTypeLabel.Location = new System.Drawing.Point(42, 136);
+            resources.ApplyResources(this.RoomTypeLabel, "RoomTypeLabel");
             this.RoomTypeLabel.Name = "RoomTypeLabel";
-            this.RoomTypeLabel.Size = new System.Drawing.Size(65, 13);
-            this.RoomTypeLabel.TabIndex = 3;
-            this.RoomTypeLabel.Text = "Room Type:";
             // 
             // FloorLabel
             // 
-            this.FloorLabel.AutoSize = true;
-            this.FloorLabel.Location = new System.Drawing.Point(42, 102);
+            resources.ApplyResources(this.FloorLabel, "FloorLabel");
             this.FloorLabel.Name = "FloorLabel";
-            this.FloorLabel.Size = new System.Drawing.Size(33, 13);
-            this.FloorLabel.TabIndex = 2;
-            this.FloorLabel.Text = "Floor:";
             // 
             // RoomNameLabel
             // 
-            this.RoomNameLabel.AutoSize = true;
-            this.RoomNameLabel.Location = new System.Drawing.Point(42, 68);
+            resources.ApplyResources(this.RoomNameLabel, "RoomNameLabel");
             this.RoomNameLabel.Name = "RoomNameLabel";
-            this.RoomNameLabel.Size = new System.Drawing.Size(69, 13);
-            this.RoomNameLabel.TabIndex = 1;
-            this.RoomNameLabel.Text = "Room Name:";
             // 
             // RoomNumLabel
             // 
-            this.RoomNumLabel.AutoSize = true;
-            this.RoomNumLabel.Location = new System.Drawing.Point(42, 38);
+            resources.ApplyResources(this.RoomNumLabel, "RoomNumLabel");
             this.RoomNumLabel.Name = "RoomNumLabel";
-            this.RoomNumLabel.Size = new System.Drawing.Size(78, 13);
-            this.RoomNumLabel.TabIndex = 0;
-            this.RoomNumLabel.Text = "Room Number:";
             // 
             // RoomDetailTab
             // 
@@ -356,58 +303,36 @@
             this.RoomDetailTab.Controls.Add(this.RDCurrentTempLBL);
             this.RoomDetailTab.Controls.Add(this.RDSelectRoomLBL);
             this.RoomDetailTab.Controls.Add(this.SelectRoomCBox);
-            this.RoomDetailTab.Location = new System.Drawing.Point(4, 22);
+            resources.ApplyResources(this.RoomDetailTab, "RoomDetailTab");
             this.RoomDetailTab.Name = "RoomDetailTab";
-            this.RoomDetailTab.Padding = new System.Windows.Forms.Padding(3);
-            this.RoomDetailTab.Size = new System.Drawing.Size(792, 424);
-            this.RoomDetailTab.TabIndex = 2;
-            this.RoomDetailTab.Text = "Room Detail";
             this.RoomDetailTab.UseVisualStyleBackColor = true;
             // 
             // RDStatusLBL
             // 
-            this.RDStatusLBL.AutoSize = true;
-            this.RDStatusLBL.Location = new System.Drawing.Point(40, 154);
+            resources.ApplyResources(this.RDStatusLBL, "RDStatusLBL");
             this.RDStatusLBL.Name = "RDStatusLBL";
-            this.RDStatusLBL.Size = new System.Drawing.Size(40, 13);
-            this.RDStatusLBL.TabIndex = 4;
-            this.RDStatusLBL.Text = "Status:";
             // 
             // RDDesiredTempLBL
             // 
-            this.RDDesiredTempLBL.AutoSize = true;
-            this.RDDesiredTempLBL.Location = new System.Drawing.Point(40, 109);
+            resources.ApplyResources(this.RDDesiredTempLBL, "RDDesiredTempLBL");
             this.RDDesiredTempLBL.Name = "RDDesiredTempLBL";
-            this.RDDesiredTempLBL.Size = new System.Drawing.Size(109, 13);
-            this.RDDesiredTempLBL.TabIndex = 3;
-            this.RDDesiredTempLBL.Text = "Desired Temperature:";
             // 
             // RDCurrentTempLBL
             // 
-            this.RDCurrentTempLBL.AutoSize = true;
-            this.RDCurrentTempLBL.Location = new System.Drawing.Point(40, 75);
+            resources.ApplyResources(this.RDCurrentTempLBL, "RDCurrentTempLBL");
             this.RDCurrentTempLBL.Name = "RDCurrentTempLBL";
-            this.RDCurrentTempLBL.Size = new System.Drawing.Size(107, 13);
-            this.RDCurrentTempLBL.TabIndex = 2;
-            this.RDCurrentTempLBL.Text = "Current Temperature:";
             // 
             // RDSelectRoomLBL
             // 
-            this.RDSelectRoomLBL.AutoSize = true;
-            this.RDSelectRoomLBL.Location = new System.Drawing.Point(40, 30);
+            resources.ApplyResources(this.RDSelectRoomLBL, "RDSelectRoomLBL");
             this.RDSelectRoomLBL.Name = "RDSelectRoomLBL";
-            this.RDSelectRoomLBL.Size = new System.Drawing.Size(71, 13);
-            this.RDSelectRoomLBL.TabIndex = 1;
-            this.RDSelectRoomLBL.Text = "Select Room:";
             // 
             // SelectRoomCBox
             // 
             this.SelectRoomCBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.SelectRoomCBox.FormattingEnabled = true;
-            this.SelectRoomCBox.Location = new System.Drawing.Point(151, 23);
+            resources.ApplyResources(this.SelectRoomCBox, "SelectRoomCBox");
             this.SelectRoomCBox.Name = "SelectRoomCBox";
-            this.SelectRoomCBox.Size = new System.Drawing.Size(180, 21);
-            this.SelectRoomCBox.TabIndex = 0;
             // 
             // TempetureHistoryTab
             // 
@@ -419,21 +344,14 @@
             this.TempetureHistoryTab.Controls.Add(this.THFromLBL);
             this.TempetureHistoryTab.Controls.Add(this.THSelectRoomCBox);
             this.TempetureHistoryTab.Controls.Add(this.THSelectRoomLBL);
-            this.TempetureHistoryTab.Location = new System.Drawing.Point(4, 22);
+            resources.ApplyResources(this.TempetureHistoryTab, "TempetureHistoryTab");
             this.TempetureHistoryTab.Name = "TempetureHistoryTab";
-            this.TempetureHistoryTab.Padding = new System.Windows.Forms.Padding(3);
-            this.TempetureHistoryTab.Size = new System.Drawing.Size(792, 424);
-            this.TempetureHistoryTab.TabIndex = 3;
-            this.TempetureHistoryTab.Text = "Temperature History";
             this.TempetureHistoryTab.UseVisualStyleBackColor = true;
             // 
             // THRefreshBTN
             // 
-            this.THRefreshBTN.Location = new System.Drawing.Point(25, 360);
+            resources.ApplyResources(this.THRefreshBTN, "THRefreshBTN");
             this.THRefreshBTN.Name = "THRefreshBTN";
-            this.THRefreshBTN.Size = new System.Drawing.Size(110, 28);
-            this.THRefreshBTN.TabIndex = 7;
-            this.THRefreshBTN.Text = "Refresh";
             this.THRefreshBTN.UseVisualStyleBackColor = true;
             // 
             // THGrid
@@ -446,84 +364,64 @@
             this.Date,
             this.Time,
             this.Temperature});
-            this.THGrid.Location = new System.Drawing.Point(25, 105);
+            resources.ApplyResources(this.THGrid, "THGrid");
             this.THGrid.MultiSelect = false;
             this.THGrid.Name = "THGrid";
             this.THGrid.ReadOnly = true;
             this.THGrid.RowHeadersVisible = false;
             this.THGrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.THGrid.Size = new System.Drawing.Size(735, 245);
-            this.THGrid.TabIndex = 6;
             // 
             // Date
             // 
-            this.Date.HeaderText = "Date";
+            resources.ApplyResources(this.Date, "Date");
             this.Date.Name = "Date";
             this.Date.ReadOnly = true;
             // 
             // Time
             // 
-            this.Time.HeaderText = "Time";
+            resources.ApplyResources(this.Time, "Time");
             this.Time.Name = "Time";
             this.Time.ReadOnly = true;
             // 
             // Temperature
             // 
-            this.Temperature.HeaderText = "Temperature (°C)";
+            resources.ApplyResources(this.Temperature, "Temperature");
             this.Temperature.Name = "Temperature";
             this.Temperature.ReadOnly = true;
             // 
             // THDatePicker
             // 
             this.THDatePicker.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.THDatePicker.Location = new System.Drawing.Point(355, 61);
+            resources.ApplyResources(this.THDatePicker, "THDatePicker");
             this.THDatePicker.Name = "THDatePicker";
-            this.THDatePicker.Size = new System.Drawing.Size(150, 20);
-            this.THDatePicker.TabIndex = 5;
             // 
             // THToLBL
             // 
-            this.THToLBL.AutoSize = true;
-            this.THToLBL.Location = new System.Drawing.Point(320, 65);
+            resources.ApplyResources(this.THToLBL, "THToLBL");
             this.THToLBL.Name = "THToLBL";
-            this.THToLBL.Size = new System.Drawing.Size(23, 13);
-            this.THToLBL.TabIndex = 4;
-            this.THToLBL.Text = "To:";
             // 
             // THStartDatePicker
             // 
             this.THStartDatePicker.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.THStartDatePicker.Location = new System.Drawing.Point(130, 61);
+            resources.ApplyResources(this.THStartDatePicker, "THStartDatePicker");
             this.THStartDatePicker.Name = "THStartDatePicker";
-            this.THStartDatePicker.Size = new System.Drawing.Size(150, 20);
-            this.THStartDatePicker.TabIndex = 3;
             // 
             // THFromLBL
             // 
-            this.THFromLBL.AutoSize = true;
-            this.THFromLBL.Location = new System.Drawing.Point(25, 65);
+            resources.ApplyResources(this.THFromLBL, "THFromLBL");
             this.THFromLBL.Name = "THFromLBL";
-            this.THFromLBL.Size = new System.Drawing.Size(33, 13);
-            this.THFromLBL.TabIndex = 2;
-            this.THFromLBL.Text = "From:";
             // 
             // THSelectRoomCBox
             // 
             this.THSelectRoomCBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.THSelectRoomCBox.FormattingEnabled = true;
-            this.THSelectRoomCBox.Location = new System.Drawing.Point(130, 21);
+            resources.ApplyResources(this.THSelectRoomCBox, "THSelectRoomCBox");
             this.THSelectRoomCBox.Name = "THSelectRoomCBox";
-            this.THSelectRoomCBox.Size = new System.Drawing.Size(180, 21);
-            this.THSelectRoomCBox.TabIndex = 1;
             // 
             // THSelectRoomLBL
             // 
-            this.THSelectRoomLBL.AutoSize = true;
-            this.THSelectRoomLBL.Location = new System.Drawing.Point(25, 25);
+            resources.ApplyResources(this.THSelectRoomLBL, "THSelectRoomLBL");
             this.THSelectRoomLBL.Name = "THSelectRoomLBL";
-            this.THSelectRoomLBL.Size = new System.Drawing.Size(71, 13);
-            this.THSelectRoomLBL.TabIndex = 0;
-            this.THSelectRoomLBL.Text = "Select Room:";
             // 
             // TemperureControlTab
             // 
@@ -536,38 +434,25 @@
             this.TemperureControlTab.Controls.Add(this.TCCurrentTempLBL);
             this.TemperureControlTab.Controls.Add(this.TCSelectRoomCBox);
             this.TemperureControlTab.Controls.Add(this.TCSelectRoomLBL);
-            this.TemperureControlTab.Location = new System.Drawing.Point(4, 22);
+            resources.ApplyResources(this.TemperureControlTab, "TemperureControlTab");
             this.TemperureControlTab.Name = "TemperureControlTab";
-            this.TemperureControlTab.Padding = new System.Windows.Forms.Padding(3);
-            this.TemperureControlTab.Size = new System.Drawing.Size(792, 424);
-            this.TemperureControlTab.TabIndex = 4;
-            this.TemperureControlTab.Text = "Temperature Control";
             this.TemperureControlTab.UseVisualStyleBackColor = true;
             // 
             // ControlStatusLabel
             // 
-            this.ControlStatusLabel.AutoSize = true;
-            this.ControlStatusLabel.Location = new System.Drawing.Point(25, 250);
+            resources.ApplyResources(this.ControlStatusLabel, "ControlStatusLabel");
             this.ControlStatusLabel.Name = "ControlStatusLabel";
-            this.ControlStatusLabel.Size = new System.Drawing.Size(0, 13);
-            this.ControlStatusLabel.TabIndex = 8;
             // 
             // TCResetBTN
             // 
-            this.TCResetBTN.Location = new System.Drawing.Point(200, 195);
+            resources.ApplyResources(this.TCResetBTN, "TCResetBTN");
             this.TCResetBTN.Name = "TCResetBTN";
-            this.TCResetBTN.Size = new System.Drawing.Size(100, 30);
-            this.TCResetBTN.TabIndex = 7;
-            this.TCResetBTN.Text = "Reset";
             this.TCResetBTN.UseVisualStyleBackColor = true;
             // 
             // TCUpdateBTN
             // 
-            this.TCUpdateBTN.Location = new System.Drawing.Point(25, 195);
+            resources.ApplyResources(this.TCUpdateBTN, "TCUpdateBTN");
             this.TCUpdateBTN.Name = "TCUpdateBTN";
-            this.TCUpdateBTN.Size = new System.Drawing.Size(160, 30);
-            this.TCUpdateBTN.TabIndex = 6;
-            this.TCUpdateBTN.Text = "Update Temperature";
             this.TCUpdateBTN.UseVisualStyleBackColor = true;
             // 
             // TCDesiredTempNumUpDown
@@ -578,7 +463,7 @@
             0,
             0,
             65536});
-            this.TCDesiredTempNumUpDown.Location = new System.Drawing.Point(230, 136);
+            resources.ApplyResources(this.TCDesiredTempNumUpDown, "TCDesiredTempNumUpDown");
             this.TCDesiredTempNumUpDown.Maximum = new decimal(new int[] {
             35,
             0,
@@ -590,8 +475,6 @@
             0,
             0});
             this.TCDesiredTempNumUpDown.Name = "TCDesiredTempNumUpDown";
-            this.TCDesiredTempNumUpDown.Size = new System.Drawing.Size(100, 20);
-            this.TCDesiredTempNumUpDown.TabIndex = 5;
             this.TCDesiredTempNumUpDown.Value = new decimal(new int[] {
             21,
             0,
@@ -600,68 +483,43 @@
             // 
             // TCDesiredTempLBL
             // 
-            this.TCDesiredTempLBL.AutoSize = true;
-            this.TCDesiredTempLBL.Location = new System.Drawing.Point(25, 140);
+            resources.ApplyResources(this.TCDesiredTempLBL, "TCDesiredTempLBL");
             this.TCDesiredTempLBL.Name = "TCDesiredTempLBL";
-            this.TCDesiredTempLBL.Size = new System.Drawing.Size(109, 13);
-            this.TCDesiredTempLBL.TabIndex = 4;
-            this.TCDesiredTempLBL.Text = "Desired Temperature:";
             // 
             // TCCurrentTempPrintLBL
             // 
-            this.TCCurrentTempPrintLBL.AutoSize = true;
-            this.TCCurrentTempPrintLBL.Location = new System.Drawing.Point(230, 95);
+            resources.ApplyResources(this.TCCurrentTempPrintLBL, "TCCurrentTempPrintLBL");
             this.TCCurrentTempPrintLBL.Name = "TCCurrentTempPrintLBL";
-            this.TCCurrentTempPrintLBL.Size = new System.Drawing.Size(27, 13);
-            this.TCCurrentTempPrintLBL.TabIndex = 3;
-            this.TCCurrentTempPrintLBL.Text = "-- °C";
             // 
             // TCCurrentTempLBL
             // 
-            this.TCCurrentTempLBL.AutoSize = true;
-            this.TCCurrentTempLBL.Location = new System.Drawing.Point(25, 95);
+            resources.ApplyResources(this.TCCurrentTempLBL, "TCCurrentTempLBL");
             this.TCCurrentTempLBL.Name = "TCCurrentTempLBL";
-            this.TCCurrentTempLBL.Size = new System.Drawing.Size(107, 13);
-            this.TCCurrentTempLBL.TabIndex = 2;
-            this.TCCurrentTempLBL.Text = "Current Temperature:";
             // 
             // TCSelectRoomCBox
             // 
             this.TCSelectRoomCBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.TCSelectRoomCBox.FormattingEnabled = true;
-            this.TCSelectRoomCBox.Location = new System.Drawing.Point(180, 31);
+            resources.ApplyResources(this.TCSelectRoomCBox, "TCSelectRoomCBox");
             this.TCSelectRoomCBox.Name = "TCSelectRoomCBox";
-            this.TCSelectRoomCBox.Size = new System.Drawing.Size(200, 21);
-            this.TCSelectRoomCBox.TabIndex = 1;
             // 
             // TCSelectRoomLBL
             // 
-            this.TCSelectRoomLBL.AutoSize = true;
-            this.TCSelectRoomLBL.Location = new System.Drawing.Point(25, 35);
+            resources.ApplyResources(this.TCSelectRoomLBL, "TCSelectRoomLBL");
             this.TCSelectRoomLBL.Name = "TCSelectRoomLBL";
-            this.TCSelectRoomLBL.Size = new System.Drawing.Size(71, 13);
-            this.TCSelectRoomLBL.TabIndex = 0;
-            this.TCSelectRoomLBL.Text = "Select Room:";
             // 
             // AlertsTab
             // 
             this.AlertsTab.Controls.Add(this.ARefreshBTN);
             this.AlertsTab.Controls.Add(this.AlertsGrid);
-            this.AlertsTab.Location = new System.Drawing.Point(4, 22);
+            resources.ApplyResources(this.AlertsTab, "AlertsTab");
             this.AlertsTab.Name = "AlertsTab";
-            this.AlertsTab.Padding = new System.Windows.Forms.Padding(10);
-            this.AlertsTab.Size = new System.Drawing.Size(792, 424);
-            this.AlertsTab.TabIndex = 5;
-            this.AlertsTab.Text = "Alerts";
             this.AlertsTab.UseVisualStyleBackColor = true;
             // 
             // ARefreshBTN
             // 
-            this.ARefreshBTN.Location = new System.Drawing.Point(13, 325);
+            resources.ApplyResources(this.ARefreshBTN, "ARefreshBTN");
             this.ARefreshBTN.Name = "ARefreshBTN";
-            this.ARefreshBTN.Size = new System.Drawing.Size(130, 28);
-            this.ARefreshBTN.TabIndex = 1;
-            this.ARefreshBTN.Text = "Refresh Alerts";
             this.ARefreshBTN.UseVisualStyleBackColor = true;
             // 
             // AlertsGrid
@@ -676,55 +534,73 @@
             this.AlertsCurrentColumn,
             this.AlertsDesiredColumn,
             this.AlertsStatusColumn});
-            this.AlertsGrid.Location = new System.Drawing.Point(13, 13);
+            resources.ApplyResources(this.AlertsGrid, "AlertsGrid");
             this.AlertsGrid.MultiSelect = false;
             this.AlertsGrid.Name = "AlertsGrid";
             this.AlertsGrid.ReadOnly = true;
             this.AlertsGrid.RowHeadersVisible = false;
             this.AlertsGrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.AlertsGrid.Size = new System.Drawing.Size(766, 300);
-            this.AlertsGrid.TabIndex = 0;
             // 
             // AlertsRoomNumberColumn
             // 
-            this.AlertsRoomNumberColumn.HeaderText = "Room Number";
+            resources.ApplyResources(this.AlertsRoomNumberColumn, "AlertsRoomNumberColumn");
             this.AlertsRoomNumberColumn.Name = "AlertsRoomNumberColumn";
             this.AlertsRoomNumberColumn.ReadOnly = true;
             // 
             // AlertsRoomNameColumn
             // 
-            this.AlertsRoomNameColumn.HeaderText = "Room Name";
+            resources.ApplyResources(this.AlertsRoomNameColumn, "AlertsRoomNameColumn");
             this.AlertsRoomNameColumn.Name = "AlertsRoomNameColumn";
             this.AlertsRoomNameColumn.ReadOnly = true;
             // 
             // AlertsCurrentColumn
             // 
-            this.AlertsCurrentColumn.HeaderText = "Current Temperature";
+            resources.ApplyResources(this.AlertsCurrentColumn, "AlertsCurrentColumn");
             this.AlertsCurrentColumn.Name = "AlertsCurrentColumn";
             this.AlertsCurrentColumn.ReadOnly = true;
             // 
             // AlertsDesiredColumn
             // 
-            this.AlertsDesiredColumn.HeaderText = "Desired Temperature";
+            resources.ApplyResources(this.AlertsDesiredColumn, "AlertsDesiredColumn");
             this.AlertsDesiredColumn.Name = "AlertsDesiredColumn";
             this.AlertsDesiredColumn.ReadOnly = true;
             // 
             // AlertsStatusColumn
             // 
-            this.AlertsStatusColumn.HeaderText = "Status";
+            resources.ApplyResources(this.AlertsStatusColumn, "AlertsStatusColumn");
             this.AlertsStatusColumn.Name = "AlertsStatusColumn";
             this.AlertsStatusColumn.ReadOnly = true;
             // 
+            // SettingTab
+            // 
+            this.SettingTab.Controls.Add(this.LanguageLBL);
+            this.SettingTab.Controls.Add(this.LanguageCBox);
+            resources.ApplyResources(this.SettingTab, "SettingTab");
+            this.SettingTab.Name = "SettingTab";
+            this.SettingTab.UseVisualStyleBackColor = true;
+            // 
+            // LanguageLBL
+            // 
+            resources.ApplyResources(this.LanguageLBL, "LanguageLBL");
+            this.LanguageLBL.Name = "LanguageLBL";
+            // 
+            // LanguageCBox
+            // 
+            this.LanguageCBox.FormattingEnabled = true;
+            this.LanguageCBox.Items.AddRange(new object[] {
+            resources.GetString("LanguageCBox.Items"),
+            resources.GetString("LanguageCBox.Items1"),
+            resources.GetString("LanguageCBox.Items2")});
+            resources.ApplyResources(this.LanguageCBox, "LanguageCBox");
+            this.LanguageCBox.Name = "LanguageCBox";
+            this.LanguageCBox.SelectedIndexChanged += new System.EventHandler(this.LanguageCBox_SelectedIndexChanged);
+            // 
             // HeliosForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.TabMenu);
-            this.MinimumSize = new System.Drawing.Size(650, 400);
             this.Name = "HeliosForm";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "HELIOS";
             this.TabMenu.ResumeLayout(false);
             this.DashboardTab.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.DashboardGrid)).EndInit();
@@ -742,6 +618,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.TCDesiredTempNumUpDown)).EndInit();
             this.AlertsTab.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.AlertsGrid)).EndInit();
+            this.SettingTab.ResumeLayout(false);
+            this.SettingTab.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -806,5 +684,8 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn Date;
         private System.Windows.Forms.DataGridViewTextBoxColumn Time;
         private System.Windows.Forms.DataGridViewTextBoxColumn Temperature;
+        private System.Windows.Forms.TabPage SettingTab;
+        private System.Windows.Forms.ComboBox LanguageCBox;
+        private System.Windows.Forms.Label LanguageLBL;
     }
 }

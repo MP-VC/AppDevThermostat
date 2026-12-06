@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema"><xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="DashboardTab.Text" xml:space="preserve"><value>Tableau de bord</value></data><data name="RoomsTab.Text" xml:space="preserve"><value>Pièces</value></data><data name="RoomDetailTab.Text" xml:space="preserve"><value>Détails de la pièce</value></data><data name="TempetureHistoryTab.Text" xml:space="preserve"><value>Historique des températures</value></data><data name="TemperureControlTab.Text" xml:space="preserve"><value>Contrôle de la température</value></data><data name="AlertsTab.Text" xml:space="preserve"><value>Alertes</value></data><data name="LanguageLBL.Text" xml:space="preserve"><value>Langue :</value></data><data name="LanguageCBox.Items" xml:space="preserve"><value>Anglais</value></data><data name="LanguageCBox.Items1" xml:space="preserve"><value>Français</value></data><data name="LanguageCBox.Items2" xml:space="preserve"><value>Espagnol</value></data><data name="SettingTab.Text" xml:space="preserve"><value>Paramètres</value></data><data name="RoomNumber.HeaderText" xml:space="preserve"><value>Numéro de pièce</value></data><data name="RoomName.HeaderText" xml:space="preserve"><value>Nom de la pièce</value></data><data name="Current.HeaderText" xml:space="preserve"><value>Température actuelle</value></data><data name="Desired.HeaderText" xml:space="preserve"><value>Température souhaitée</value></data><data name="Status.HeaderText" xml:space="preserve"><value>État</value></data><data name="DeleteRoomButton.Text" xml:space="preserve"><value>Supprimer la pièce</value></data><data name="EditRoomButton.Text" xml:space="preserve"><value>Modifier la pièce</value></data><data name="AddRoomButton.Text" xml:space="preserve"><value>Ajouter une pièce</value></data><data name="DesiredTempLabel.Text" xml:space="preserve"><value>Température souhaitée :</value></data><data name="CurrentTempLabel.Text" xml:space="preserve"><value>Température actuelle :</value></data><data name="RoomTypeLabel.Text" xml:space="preserve"><value>Type de pièce :</value></data><data name="FloorLabel.Text" xml:space="preserve"><value>Étage :</value></data><data name="RoomNameLabel.Text" xml:space="preserve"><value>Nom de la pièce :</value></data><data name="RoomNumLabel.Text" xml:space="preserve"><value>Numéro de pièce :</value></data><data name="RDStatusLBL.Text" xml:space="preserve"><value>État :</value></data><data name="RDDesiredTempLBL.Text" xml:space="preserve"><value>Température souhaitée :</value></data><data name="RDCurrentTempLBL.Text" xml:space="preserve"><value>Température actuelle :</value></data><data name="RDSelectRoomLBL.Text" xml:space="preserve"><value>Sélectionner une pièce :</value></data><data name="THRefreshBTN.Text" xml:space="preserve"><value>Actualiser</value></data><data name="Date.HeaderText" xml:space="preserve"><value>Date</value></data><data name="Time.HeaderText" xml:space="preserve"><value>Heure</value></data><data name="Temperature.HeaderText" xml:space="preserve"><value>Température (°C)</value></data><data name="THToLBL.Text" xml:space="preserve"><value>Au :</value></data><data name="THFromLBL.Text" xml:space="preserve"><value>Du :</value></data><data name="THSelectRoomLBL.Text" xml:space="preserve"><value>Sélectionner une pièce :</value></data><data name="TCResetBTN.Text" xml:space="preserve"><value>Réinitialiser</value></data><data name="TCUpdateBTN.Text" xml:space="preserve"><value>Mettre à jour la température</value></data><data name="TCDesiredTempLBL.Text" xml:space="preserve"><value>Température souhaitée :</value></data><data name="TCCurrentTempPrintLBL.Text" xml:space="preserve"><value>-- °C</value></data><data name="TCCurrentTempLBL.Text" xml:space="preserve"><value>Température actuelle :</value></data><data name="TCSelectRoomLBL.Text" xml:space="preserve"><value>Sélectionner une pièce :</value></data><data name="ARefreshBTN.Text" xml:space="preserve"><value>Actualiser les alertes</value></data><data name="AlertsRoomNumberColumn.HeaderText" xml:space="preserve"><value>Numéro de pièce</value></data><data name="AlertsRoomNameColumn.HeaderText" xml:space="preserve"><value>Nom de la pièce</value></data><data name="AlertsCurrentColumn.HeaderText" xml:space="preserve"><value>Température actuelle</value></data><data name="AlertsDesiredColumn.HeaderText" xml:space="preserve"><value>Température souhaitée</value></data><data name="AlertsStatusColumn.HeaderText" xml:space="preserve"><value>État</value></data><data name="$this.Text" xml:space="preserve"><value>HELIOS</value></data></root>

@@ -17,3 +17,9 @@ C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDe
 C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.exe
 C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.pdb
 C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.HeliosForm.resources
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\bin\Debug\fr\AppDevThermostat.resources.dll
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.HeliosForm.fr.resources
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\fr\AppDevThermostat.resources.dll
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\bin\Debug\es\AppDevThermostat.resources.dll
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\AppDevThermostat.HeliosForm.es.resources
+C:\Users\mp\source\repos\MP-VC\AppDevThermostat\AppDevThermostat\obj\Debug\es\AppDevThermostat.resources.dll
