@@ -623,7 +623,6 @@
             this.ResumeLayout(false);
 
         }
-
         private System.Windows.Forms.TabControl TabMenu;
         private System.Windows.Forms.TabPage DashboardTab;
         private System.Windows.Forms.TabPage RoomsTab;
